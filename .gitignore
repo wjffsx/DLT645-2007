@@ -25,6 +25,9 @@ cover.html
 go.work
 go.work.sum
 
+# Go module checksum - auto-generated, excluded from version control
+go.sum
+
 # IDE
 .idea/
 .vscode/
